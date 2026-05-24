@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Valor Justo - Lei 6.404/76</title>
+
+<style>
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:linear-gradient(180deg,#2e1065,#581c87,#7e22ce);
+  color:white;
+}
+
+.app{
+  max-width:430px;
+  margin:auto;
+  min-height:100vh;
+  padding:16px;
+}
+
+.header{
+  background:linear-gradient(135deg,#4c1d95,#7e22ce,#c084fc);
+  border-radius:28px;
+  padding:24px 16px;
+  text-align:center;
+  margin-bottom:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+.header h1{
+  margin:0;
+  font-size:29px;
+  line-height:1.15;
+  font-weight:900;
+}
+
+.header p{
+  font-size:18px;
+  margin:10px 0 0;
+  color:#f3e8ff;
+  font-weight:bold;
+}
+
+.counter{
+  text-align:center;
+  font-size:18px;
+  font-weight:bold;
+  color:#f3e8ff;
+  margin-bottom:12px;
+}
+
+.card{
+  display:none;
+  background:white;
+  color:#2e1065;
+  border-radius:28px;
+  padding:26px 22px;
+  min-height:560px;
+  box-shadow:0 14px 32px rgba(0,0,0,.45);
+}
+
+.card.active{
+  display:block;
+}
+
+.card h2{
+  margin-top:0;
+  font-size:29px;
+  line-height:1.15;
+  color:#6b21a8;
+  font-weight:900;
+}
+
+.card h3{
+  font-size:24px;
+  color:#4c1d95;
+}
+
+.card p,
+.card li{
+  font-size:22px;
+  line-height:1.45;
+}
+
+ul{
+  padding-left:24px;
+}
+
+li{
+  margin-bottom:12px;
+}
+
+.destaque{
+  background:#f3e8ff;
+  border-left:8px solid #7e22ce;
+  border-radius:18px;
+  padding:15px;
+  margin:18px 0;
+  font-size:22px;
+  font-weight:900;
+  color:#3b0764;
+}
+
+.resumo{
+  background:#e9d5ff;
+  border-radius:20px;
+  padding:16px;
+  font-size:22px;
+  font-weight:900;
+  color:#3b0764;
+  margin-top:18px;
+}
+
+.nav{
+  display:flex;
+  gap:12px;
+  margin-top:16px;
+}
+
+button{
+  flex:1;
+  border:none;
+  padding:18px 10px;
+  font-size:22px;
+  font-weight:900;
+  border-radius:20px;
+  cursor:pointer;
+  color:white;
+  background:linear-gradient(135deg,#4c1d95,#7e22ce,#a855f7);
+  box-shadow:0 8px 18px rgba(0,0,0,.4);
+}
+
+button:active{
+  transform:scale(.97);
+}
+
+.footer{
+  text-align:center;
+  color:#f3e8ff;
+  font-size:15px;
+  font-weight:bold;
+  margin-top:18px;
+  padding-bottom:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <div class="header">
+    <h1>Valor Justo na Lei 6.404/76</h1>
+    <p>Revisão rápida para celular</p>
+  </div>
+
+  <div class="counter" id="counter"></div>
+
+  <div class="card active">
+    <h2>🎯 Valor Justo</h2>
+    <p>O valor justo varia conforme o tipo de bem, direito ou ativo avaliado.</p>
+    <div class="destaque">
+      A Lei 6.404/76 apresenta definições específicas.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📌 A Lei trata de:</h2>
+    <ul>
+      <li>Matérias-primas e bens em almoxarifado.</li>
+      <li>Bens ou direitos destinados à venda.</li>
+      <li>Investimentos.</li>
+      <li>Instrumentos financeiros.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🟢 Matérias-primas e Almoxarifado</h2>
+    <p>O valor justo corresponde ao preço pelo qual possam ser repostos mediante compra no mercado.</p>
+    <div class="destaque">
+      Ideia principal: custo de reposição.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🛒 Pergunta-chave</h2>
+    <p>Para matérias-primas e bens em almoxarifado, pense:</p>
+    <div class="resumo">
+      Quanto custaria comprar novamente no mercado?
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🟡 Bens ou Direitos Destinados à Venda</h2>
+    <p>O valor justo corresponde ao preço líquido de realização mediante venda no mercado.</p>
+    <div class="destaque">
+      Aqui o foco é o valor líquido da venda.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>➖ Deduções</h2>
+    <p>No caso dos bens ou direitos destinados à venda, devem ser deduzidos:</p>
+    <ul>
+      <li>Impostos.</li>
+      <li>Despesas necessárias para a venda.</li>
+      <li>Margem de lucro.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>💡 Ideia de Prova</h2>
+    <p>Bens destinados à venda não usam simplesmente o preço bruto.</p>
+    <div class="resumo">
+      Usa-se o preço líquido de realização.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🔵 Investimentos</h2>
+    <p>O valor justo corresponde ao valor líquido pelo qual possam ser alienados a terceiros.</p>
+    <div class="destaque">
+      Alienar significa vender ou transferir.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📌 Investimentos</h2>
+    <p>A lógica é identificar quanto poderia ser obtido na alienação do investimento.</p>
+    <div class="resumo">
+      Investimentos = valor líquido de alienação.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>⚫ Instrumentos Financeiros</h2>
+    <p>O valor justo corresponde ao valor que pode ser obtido em mercado ativo.</p>
+    <div class="destaque">
+      O mercado ativo fornece referência para mensuração.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🤝 Condições da Transação</h2>
+    <p>Para instrumentos financeiros, a transação deve ser:</p>
+    <ul>
+      <li>Não compulsória.</li>
+      <li>Realizada entre partes independentes.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>⚠️ Mercado Ativo</h2>
+    <p>É um mercado em que há negociações frequentes e preços disponíveis.</p>
+    <div class="destaque">
+      Ajuda a indicar o valor justo com maior confiabilidade.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🚫 Transação Não Compulsória</h2>
+    <p>Significa que nenhuma das partes está obrigada a negociar.</p>
+    <div class="resumo">
+      É uma negociação livre.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>👥 Partes Independentes</h2>
+    <p>São partes que negociam sem vínculo de dependência ou influência forçada.</p>
+    <div class="destaque">
+      A negociação deve refletir condições normais de mercado.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🎯 Resumo Final</h2>
+    <p><strong>Almoxarifado:</strong> preço de reposição.</p>
+    <p><strong>Destinados à venda:</strong> preço líquido de realização.</p>
+    <p><strong>Investimentos:</strong> valor líquido de alienação.</p>
+    <p><strong>Instrumentos financeiros:</strong> valor em mercado ativo.</p>
+  </div>
+
+  <div class="card">
+    <h2>🚀 Memorização Rápida</h2>
+    <div class="resumo">
+      Almoxarifado = repor<br><br>
+      Venda = realizar líquido<br><br>
+      Investimento = alienar<br><br>
+      Financeiro = mercado ativo
+    </div>
+  </div>
+
+  <div class="nav">
+    <button onclick="voltar()">⬅ Voltar</button>
+    <button onclick="proxima()">Próxima ➡</button>
+  </div>
+
+  <div class="footer">
+    Curso de Contabilidade Professor Moreira<br>
+    WhatsApp: (61) 98532-3574
+  </div>
+
+</div>
+
+<script>
+let atual = 0;
+const cards = document.querySelectorAll('.card');
+const counter = document.getElementById('counter');
+
+function mostrarCard(){
+  cards.forEach(card => card.classList.remove('active'));
+  cards[atual].classList.add('active');
+  counter.innerHTML = "Tela " + (atual + 1) + " de " + cards.length;
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+function proxima(){
+  atual = atual < cards.length - 1 ? atual + 1 : 0;
+  mostrarCard();
+}
+
+function voltar(){
+  atual = atual > 0 ? atual - 1 : cards.length - 1;
+  mostrarCard();
+}
+
+mostrarCard();
+</script>
+
+</body>
+</html>
